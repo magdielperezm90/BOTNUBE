@@ -1,42 +1,44 @@
 {
  "version": 3,
  "capital_inicial": 10000.0,
- "actualizado": "2026-12-05 03:49 UTC",
- "ultima_vela": "2026-12-04",
- "precio_qqq": 654.41,
+ "actualizado": "2026-12-08 07:52 UTC",
+ "ultima_vela": "2026-12-07",
+ "precio_qqq": 644.16,
  "indicadores": {
-  "roc10": 1.45,
-  "valor_smc": 9941.91,
-  "valor_bh": 9038.76,
-  "tickers_alcistas": 4,
+  "roc10": 5.87,
+  "valor_smc": 9799.53,
+  "valor_bh": 8897.19,
+  "tickers_alcistas": 3,
   "tickers_total": 20
  },
  "smc": {
-  "efectivo": 3891.4770120952917,
+  "efectivo": 5715.126934164378,
   "posiciones": {
    "DIS": {
     "unidades": 18.38204,
     "costo": 1969.22,
     "entrada": 107.02,
     "fecha": "2026-10-08",
-    "precio_actual": 130.03
+    "precio_actual": 132.94
    },
    "AAPL": {
     "unidades": 4.694942,
     "costo": 1671.33,
     "entrada": 355.63,
     "fecha": "2026-11-11",
-    "precio_actual": 345.87
-   },
-   "TSLA": {
-    "unidades": 4.958914,
-    "costo": 1985.55,
-    "entrada": 400.0,
-    "fecha": "2026-11-27",
-    "precio_actual": 410.65
+    "precio_actual": 349.46
    }
   },
   "operaciones": [
+   {
+    "fecha": "2026-12-07",
+    "tipo": "VENTA (estructura rota)",
+    "ticker": "TSLA",
+    "precio": 368.12,
+    "unidades": 4.9589,
+    "valor": 1823.65,
+    "pnl": -161.9
+   },
    {
     "fecha": "2026-12-04",
     "tipo": "VENTA (estructura rota)",
@@ -1036,6 +1038,12 @@
    "smc": 9941.91,
    "bh": 9038.76,
    "roc10": 1.45
+  },
+  {
+   "fecha": "2026-12-07",
+   "smc": 9799.53,
+   "bh": 8897.19,
+   "roc10": 5.87
   }
  ]
 }
