@@ -1,35 +1,37 @@
 {
  "version": 3,
  "capital_inicial": 10000.0,
- "actualizado": "2026-12-10 10:49 UTC",
- "ultima_vela": "2026-12-09",
- "precio_qqq": 653.69,
+ "actualizado": "2026-12-11 11:47 UTC",
+ "ultima_vela": "2026-12-10",
+ "precio_qqq": 632.6,
  "indicadores": {
-  "roc10": 2.44,
-  "valor_smc": 9816.95,
-  "valor_bh": 9028.82,
-  "tickers_alcistas": 3,
+  "roc10": -0.21,
+  "valor_smc": 9750.48,
+  "valor_bh": 8737.52,
+  "tickers_alcistas": 2,
   "tickers_total": 20
  },
  "smc": {
-  "efectivo": 5715.126934164378,
+  "efectivo": 7316.517952824923,
   "posiciones": {
    "DIS": {
     "unidades": 18.38204,
     "costo": 1969.22,
     "entrada": 107.02,
     "fecha": "2026-10-08",
-    "precio_actual": 133.17
-   },
-   "AAPL": {
-    "unidades": 4.694942,
-    "costo": 1671.33,
-    "entrada": 355.63,
-    "fecha": "2026-11-11",
-    "precio_actual": 352.27
+    "precio_actual": 132.41
    }
   },
   "operaciones": [
+   {
+    "fecha": "2026-12-10",
+    "tipo": "VENTA (estructura rota)",
+    "ticker": "AAPL",
+    "precio": 341.43,
+    "unidades": 4.6949,
+    "valor": 1601.39,
+    "pnl": -69.94
+   },
    {
     "fecha": "2026-12-07",
     "tipo": "VENTA (estructura rota)",
@@ -1056,6 +1058,12 @@
    "smc": 9816.95,
    "bh": 9028.82,
    "roc10": 2.44
+  },
+  {
+   "fecha": "2026-12-10",
+   "smc": 9750.48,
+   "bh": 8737.52,
+   "roc10": -0.21
   }
  ]
 }
