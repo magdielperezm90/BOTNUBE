@@ -1,15 +1,15 @@
 {
  "version": 3,
  "capital_inicial": 10000.0,
- "actualizado": "2026-12-11 11:47 UTC",
- "ultima_vela": "2026-12-10",
- "precio_qqq": 632.6,
+ "actualizado": "2026-12-12 11:58 UTC",
+ "ultima_vela": "2026-12-11",
+ "precio_qqq": 640.57,
  "indicadores": {
-  "roc10": -0.21,
-  "valor_smc": 9750.48,
-  "valor_bh": 8737.52,
+  "roc10": -1.6,
+  "valor_smc": 9737.43,
+  "valor_bh": 8847.6,
   "tickers_alcistas": 2,
-  "tickers_total": 20
+  "tickers_total": 19
  },
  "smc": {
   "efectivo": 7316.517952824923,
@@ -19,7 +19,7 @@
     "costo": 1969.22,
     "entrada": 107.02,
     "fecha": "2026-10-08",
-    "precio_actual": 132.41
+    "precio_actual": 131.7
    }
   },
   "operaciones": [
@@ -1064,6 +1064,12 @@
    "smc": 9750.48,
    "bh": 8737.52,
    "roc10": -0.21
+  },
+  {
+   "fecha": "2026-12-11",
+   "smc": 9737.43,
+   "bh": 8847.6,
+   "roc10": -1.6
   }
  ]
 }
