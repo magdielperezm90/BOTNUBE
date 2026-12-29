@@ -1,42 +1,58 @@
 {
  "version": 3,
  "capital_inicial": 10000.0,
- "actualizado": "2026-12-26 02:38 UTC",
- "ultima_vela": "2026-12-24",
- "precio_qqq": 680.84,
+ "actualizado": "2026-12-29 04:25 UTC",
+ "ultima_vela": "2026-12-28",
+ "precio_qqq": 678.67,
  "indicadores": {
-  "roc10": 7.81,
-  "valor_smc": 9817.51,
-  "valor_bh": 9403.82,
-  "tickers_alcistas": 4,
-  "tickers_total": 20
+  "roc10": 6.13,
+  "valor_smc": 9784.08,
+  "valor_bh": 9373.84,
+  "tickers_alcistas": 5,
+  "tickers_total": 19
  },
  "smc": {
-  "efectivo": 3388.335393950419,
+  "efectivo": 1431.1275367612018,
   "posiciones": {
    "DIS": {
     "unidades": 18.38204,
     "costo": 1969.22,
     "entrada": 107.02,
     "fecha": "2026-10-08",
-    "precio_actual": 136.27
+    "precio_actual": 135.3
    },
    "V": {
     "unidades": 4.385962,
     "costo": 1964.29,
     "entrada": 447.41,
     "fecha": "2026-12-24",
-    "precio_actual": 447.41
+    "precio_actual": 447.08
    },
    "MSFT": {
     "unidades": 4.204468,
     "costo": 1963.89,
     "entrada": 466.63,
     "fecha": "2026-12-24",
-    "precio_actual": 466.63
+    "precio_actual": 463.73
+   },
+   "KO": {
+    "unidades": 20.611961,
+    "costo": 1957.21,
+    "entrada": 94.86,
+    "fecha": "2026-12-28",
+    "precio_actual": 94.86
    }
   },
   "operaciones": [
+   {
+    "fecha": "2026-12-28",
+    "tipo": "COMPRA (CHoCH +0.7%)",
+    "ticker": "KO",
+    "precio": 94.86,
+    "unidades": 20.612,
+    "valor": 1957.21,
+    "pnl": ""
+   },
    {
     "fecha": "2026-12-24",
     "tipo": "COMPRA (CHoCH +0.2%)",
@@ -1156,6 +1172,12 @@
    "smc": 9817.51,
    "bh": 9403.82,
    "roc10": 7.81
+  },
+  {
+   "fecha": "2026-12-28",
+   "smc": 9784.08,
+   "bh": 9373.84,
+   "roc10": 6.13
   }
  ]
 }
