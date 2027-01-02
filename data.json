@@ -1,7 +1,7 @@
 {
  "version": 3,
  "capital_inicial": 10000.0,
- "actualizado": "2027-01-01 03:15 UTC",
+ "actualizado": "2027-01-02 02:55 UTC",
  "ultima_vela": "2026-12-31",
  "precio_qqq": 662.52,
  "indicadores": {
@@ -9,7 +9,7 @@
   "valor_smc": 9627.31,
   "valor_bh": 9150.78,
   "tickers_alcistas": 5,
-  "tickers_total": 19
+  "tickers_total": 20
  },
  "smc": {
   "efectivo": 1431.1275367612018,
